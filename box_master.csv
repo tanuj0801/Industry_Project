@@ -1,0 +1,5 @@
+box_id,inner_length_mm,inner_width_mm,inner_height_mm,volume_cm3
+A,220,90,60,1188.0
+B,360,160,190,10944.0
+C,480,260,320,39936.0
+D,720,320,370,85248.0
